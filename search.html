@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search Train | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="search">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>Search Trains</h2>
+      <form id="searchForm" class="mt-16 grid grid-3">
+        <div>
+          <label>From Station</label>
+          <input name="from" id="from" />
+        </div>
+        <div>
+          <label>To Station</label>
+          <input name="to" id="to" />
+        </div>
+        <div>
+          <label>Travel Date</label>
+          <input type="date" name="date" id="date" />
+        </div>
+        <div class="actions mt-16">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card mt-24">
+      <h3>Available Trains</h3>
+      <div class="mt-16">
+        <table>
+          <thead>
+            <tr>
+              <th>Train No</th>
+              <th>Train Name</th>
+              <th>From</th>
+              <th>To</th>
+              <th>Time</th>
+              <th>Fare</th>
+              <th>Seats</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="searchResults"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>About Us</strong><p class="helper">Demo app.</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Social</strong><p class="helper">Twitter · Facebook · Instagram</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

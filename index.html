@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Railway System | Home</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+  <meta name="theme-color" content="#0a6cf1" />
+  <meta name="description" content="Book Your Railway Tickets Online Easily" />
+</head>
+<body data-page="home">
+  <header class="nav">
+    <div class="container nav-inner">
+      
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Book Your Railway Tickets Online Easily!</h1>
+      <p>Search trains, book tickets, and manage your journeys in one place.</p>
+    </div>
+  </section>
+
+  <main class="container mt-24 grid grid-3">
+    <div class="card">
+      <h3>Quick Search</h3>
+      <form id="quickSearch" class="mt-16">
+        <div class="grid grid-3">
+          <div>
+            <label>Source Station</label>
+            <input name="from" placeholder="e.g., Delhi" />
+          </div>
+          <div>
+            <label>Destination Station</label>
+            <input name="to" placeholder="e.g., Mumbai" />
+          </div>
+          <div>
+            <label>Travel Date</label>
+            <input type="date" name="date" />
+          </div>
+        </div>
+        <div class="mt-16 actions">
+          <button type="submit">Search Train</button>
+          <a class="ghost" href="search.html">Advanced Search</a>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>AI Travel Assistant</h3>
+      <p class="helper">Try our assistant to find trains fast.</p>
+      <form id="assistantForm" class="mt-8">
+        <input name="q" placeholder="Type a route or train name..." />
+        <div class="mt-8 actions">
+          <button>Ask</button>
+          <a class="ghost" href="search.html">Go to Search</a>
+        </div>
+      </form>
+      <div id="assistantOut" class="mt-8 helper"></div>
+    </div>
+
+    <div class="card">
+      <h3>QR Code Ticket</h3>
+      <p class="helper">Enter PNR to generate a QR for verification.</p>
+      <div class="grid grid-2 mt-8">
+        <input id="pnrInput" placeholder="Enter PNR" />
+        <button id="qrBtn">Generate QR</button>
+      </div>
+      <div id="qrBox" class="mt-16 center"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+  <strong>About Us</strong>
+  <p class="helper">Simple demo app for online railway system booking.</p>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p class="helper">support@example.com</p>
+      </div>
+      <div>
+        <strong>Social</strong>
+        <p class="helper">Twitter · Facebook · Instagram</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ FIXED LINE BELOW -->
+  <script type="module" src="assets/app.js"></script>
+  <!-- ✅ "type=module" allows modern JS (await/async) to run safely -->
+
+  <script>
+    document.querySelector('#quickSearch').addEventListener('submit', function(e){
+      e.preventDefault();
+      const q = new URLSearchParams(new FormData(this)).toString();
+      window.location.href = 'search.html?' + q;
+    });
+  </script>
+</body>
+</html>

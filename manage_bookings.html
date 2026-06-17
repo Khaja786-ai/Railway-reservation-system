@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Bookings | Admin</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="manage_bookings">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="admin_dashboard.html">Admin Panel</a>
+      <nav class="menu">
+        <a href="admin_dashboard.html">Dashboard</a>
+        <a href="manage_trains.html">Manage Trains</a>
+        <a href="manage_users.html">View Users</a>
+        <a href="manage_bookings.html">View Bookings</a>
+        <a href="manage_confirmations.html">Confirmations</a>
+        <a href="seat_availability.html">Seat Availability</a>
+        <a href="cancellations.html">Cancellations</a>
+        <a href="reports.html">Reports</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h3>All Bookings</h3>
+      <div class="mt-16">
+        <table>
+          <thead>
+            <tr>
+              <th>PNR</th>
+              <th>Train</th>
+              <th>User</th>
+              <th>From</th>
+              <th>To</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="bookingsTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Admin</strong><p class="helper">Manage trains, users, bookings.</p></div>
+      <div><strong>Contact</strong><p class="helper">admin@example.com</p></div>
+      <div><strong>Links</strong><p class="helper">Dashboard · Reports</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

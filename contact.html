@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="contact">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>Contact Us</h2>
+      <form id="contactForm" class="mt-16 grid grid-2">
+        <div>
+          <label>Name</label>
+          <input name="name" required />
+        </div>
+        <div>
+          <label>Email</label>
+          <input name="email" type="email" required />
+        </div>
+        <div class="grid-2" style="grid-column:1 / -1;">
+          <div style="grid-column:1 / -1;">
+            <label>Message</label>
+            <textarea name="message" rows="5" required></textarea>
+          </div>
+        </div>
+        <div class="actions mt-16">
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>About Us</strong><p class="helper">Demo app.</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Social</strong><p class="helper">Twitter · Facebook · Instagram</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

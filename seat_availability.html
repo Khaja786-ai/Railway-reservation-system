@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seat Availability | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="seat_availability">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="mybookings.html">My Bookings</a>
+        <a href="manage_confirmations.html">Confirmations</a>
+        <a href="cancellations.html">Cancellations</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>Check Seat Availability</h2>
+      <p class="helper mt-8">Check available seats for trains</p>
+      
+      <form id="availabilityForm" class="mt-16 grid grid-3">
+        <div>
+          <label>Train</label>
+          <select id="trainSelect" name="trainId" required>
+            <option value="">Select Train</option>
+          </select>
+        </div>
+        <div>
+          <label>Travel Date</label>
+          <input type="date" id="travelDate" name="date" required />
+        </div>
+        <div>
+          <label>Class</label>
+          <select id="classSelect" name="classType" required>
+            <option value="">Select Class</option>
+            <option value="Sleeper">Sleeper</option>
+            <option value="AC">AC</option>
+            <option value="General">General</option>
+          </select>
+        </div>
+        <div class="actions mt-16">
+          <button type="submit">Check Availability</button>
+          <button type="button" class="ghost" onclick="clearResults()">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card mt-24" id="resultsCard" style="display: none;">
+      <h3>Seat Availability Results</h3>
+      <div id="availabilityResults" class="mt-16"></div>
+    </div>
+
+    <div class="card mt-24">
+      <h3>All Seat Availability</h3>
+      <div class="mt-16">
+        <table>
+          <thead>
+            <tr>
+              <th>Train Number</th>
+              <th>Date</th>
+              <th>Class</th>
+              <th>Total Seats</th>
+              <th>Booked</th>
+              <th>Available</th>
+              <th>Last Updated</th>
+            </tr>
+          </thead>
+          <tbody id="allAvailabilityList"></tbody>
+        </table>
+        <div id="noAvailability" class="mt-16 helper" style="display: none; text-align: center;">
+          No availability data found
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+  <div><strong>About Us</strong><p class="helper">Online Railway System</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Help</strong><p class="helper">Need assistance? Contact us</p></div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
+

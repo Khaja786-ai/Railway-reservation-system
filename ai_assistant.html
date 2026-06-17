@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Travel Assistant | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+  <style>
+    .chat { height: 60vh; overflow:auto; background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:12px; }
+  </style>
+  </head>
+<body data-page="assistant">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="mybookings.html">My Bookings</a>
+        <a href="ai_assistant.html">Assistant</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>AI Travel Assistant</h2>
+      <div id="chatList" class="chat mt-16"></div>
+      <form id="chatForm" class="mt-16 grid grid-2">
+        <input name="q" placeholder="Ask e.g., from Delhi to Mumbai tomorrow or availability for 101 on 2025-11-08" />
+        <button>Send</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>About Us</strong><p class="helper">Demo app.</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Social</strong><p class="helper">Twitter · Facebook · Instagram</p></div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
+
+

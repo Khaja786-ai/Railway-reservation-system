@@ -1,0 +1,14 @@
+{
+  "name": "onlinerailway",
+  "version": "1.0.0",
+  "description": "The system uses **5 MySQL tables** based on frontend requirements:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

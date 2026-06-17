@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticket Confirmed | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+  <style>
+    .ticket-card {
+      max-width: 600px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    .ticket-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .ticket-header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    .ticket-details {
+      background: rgba(255,255,255,0.1);
+      padding: 24px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+    .ticket-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    .ticket-row:last-child {
+      border-bottom: none;
+    }
+    .ticket-label {
+      font-weight: 600;
+      opacity: 0.9;
+    }
+    .ticket-value {
+      text-align: right;
+    }
+    .qr-section {
+      text-align: center;
+      background: white;
+      color: #333;
+      padding: 24px;
+      border-radius: 12px;
+      margin-top: 24px;
+    }
+    .qr-section h3 {
+      margin-top: 0;
+      color: #667eea;
+    }
+    .actions {
+      margin-top: 24px;
+      text-align: center;
+    }
+    .actions button {
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body data-page="ticket_confirmation">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="mybookings.html">My Bookings</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="ticket-card">
+      <div class="ticket-header">
+        <h1>✅ Ticket Confirmed!</h1>
+        <p class="helper" style="color: rgba(255,255,255,0.9); margin-top: 8px;">Your booking has been confirmed</p>
+      </div>
+
+      <div class="ticket-details" id="ticketDetails">
+        <div class="ticket-row">
+          <span class="ticket-label">PNR Number:</span>
+          <span class="ticket-value" id="pnrDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Train:</span>
+          <span class="ticket-value" id="trainDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Route:</span>
+          <span class="ticket-value" id="routeDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Date:</span>
+          <span class="ticket-value" id="dateDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Passenger:</span>
+          <span class="ticket-value" id="passengerDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Amount Paid:</span>
+          <span class="ticket-value" id="amountDisplay">-</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label">Status:</span>
+          <span class="ticket-value"><span class="pill green">Confirmed</span></span>
+        </div>
+      </div>
+
+      <div class="qr-section">
+        <h3>📱 QR Code Ticket</h3>
+        <p class="helper">Show this QR code at the station for verification</p>
+        <div id="qrBox" style="margin: 20px 0;"></div>
+      </div>
+
+      <div class="actions">
+        <a href="mybookings.html"><button>View All Bookings</button></a>
+        <a href="index.html"><button class="ghost">Back to Home</button></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+  <div><strong>About Us</strong><p class="helper">Online Railway System</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Help</strong><p class="helper">Need assistance? Contact us</p></div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
+

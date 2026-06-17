@@ -1,0 +1,85 @@
+c<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="register">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="helper">
+        Hello, <span data-user>Guest</span> · 
+        <button class="ghost" data-logout>Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>Create Account</h2>
+      <form id="registerForm" class="mt-16 grid grid-2">
+        <div>
+          <label>Full Name</label>
+          <input name="fullname" required />
+        </div>
+        <div>
+          <label>Email</label>
+          <input name="email" type="email" required />
+        </div>
+        <div>
+          <label>Mobile Number</label>
+          <input name="mobile" />
+        </div>
+        <div>
+          <label>Username</label>
+          <input name="username" required />
+        </div>
+        <div>
+          <label>Password</label>
+          <input name="password" type="password" required />
+        </div>
+        <div>
+          <label>Confirm Password</label>
+          <input name="confirmPassword" type="password" required />
+        </div>
+        <div class="actions mt-16">
+          <button type="submit">Register</button>
+          <a class="ghost" href="login.html">Already have an account? Login</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>About Us</strong>
+        <p class="helper">Demo app.</p>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p class="helper">support@example.com</p>
+      </div>
+      <div>
+        <strong>Social</strong>
+        <p class="helper">Twitter · Facebook · Instagram</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ FIXED LINE BELOW -->
+  <script type="module" src="assets/app.js"></script>
+  <!-- ✅ Enables async/await support in app.js -->
+</body>
+</html>

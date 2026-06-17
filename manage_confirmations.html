@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticket Confirmations | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="manage_confirmations">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search Train</a>
+        <a href="mybookings.html">My Bookings</a>
+        <a href="seat_availability.html">Seat Availability</a>
+        <a href="cancellations.html">Cancellations</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="card">
+      <h2>Ticket Confirmations</h2>
+      <p class="helper mt-8">View all confirmed tickets</p>
+      
+      <div class="mt-16">
+        <div class="grid grid-2" style="margin-bottom: 16px;">
+          <input type="text" id="searchPNR" placeholder="Search by PNR..." />
+          <button onclick="searchByPNR()">Search</button>
+        </div>
+        
+        <table>
+          <thead>
+            <tr>
+              <th>PNR</th>
+              <th>Train</th>
+              <th>Route</th>
+              <th>Date</th>
+              <th>Passenger</th>
+              <th>Fare</th>
+              <th>Confirmed At</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="confirmationsList"></tbody>
+        </table>
+        <div id="noConfirmations" class="mt-16 helper" style="display: none; text-align: center;">
+          No confirmations found
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+  <div><strong>About Us</strong><p class="helper">Online Railway System</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Help</strong><p class="helper">Need assistance? Contact us</p></div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
+

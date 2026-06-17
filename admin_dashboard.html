@@ -1,0 +1,69 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="admin_dashboard">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="admin_dashboard.html">Admin Panel</a>
+      <nav class="menu">
+        <a href="admin_dashboard.html">Dashboard</a>
+        <a href="manage_trains.html">Manage Trains</a>
+        <a href="manage_users.html">View Users</a>
+        <a href="manage_bookings.html">View Bookings</a>
+        <a href="manage_confirmations.html">Confirmations</a>
+        <a href="seat_availability.html">Seat Availability</a>
+        <a href="cancellations.html">Cancellations</a>
+        <a href="reports.html">Reports</a>
+        <a href="index.html">Logout</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <main class="container mt-24">
+    <div class="grid grid-4" style="display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px;">
+      <div class="card center"><h3>Total Trains</h3><p class="mt-8" data-total-trains>0</p></div>
+      <div class="card center"><h3>Total Users</h3><p class="mt-8" data-total-users>0</p></div>
+      <div class="card center"><h3>Total Bookings</h3><p class="mt-8" data-total-bookings>0</p></div>
+      <div class="card center"><h3>Cancellations</h3><p class="mt-8" data-total-cancellations>0</p></div>
+    </div>
+
+    <div class="grid grid-2 mt-24">
+      <div class="card">
+        <h3>Quick Actions</h3>
+        <div class="actions mt-16">
+          <a href="manage_trains.html"><button>Manage Trains</button></a>
+          <a href="manage_users.html"><button class="ghost">View Users</button></a>
+          <a href="manage_bookings.html"><button class="ghost">View Bookings</button></a>
+          <a href="manage_confirmations.html"><button class="ghost">Confirmations</button></a>
+          <a href="seat_availability.html"><button class="ghost">Seat Availability</button></a>
+          <a href="cancellations.html"><button class="ghost">Cancellations</button></a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Assistant</h3>
+        <form id="assistantForm" class="mt-8"><input name="q" placeholder="Find trains by name or route..." /><div class="mt-8"><button>Search</button></div></form>
+        <div id="assistantOut" class="helper mt-8"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Admin</strong><p class="helper">Manage trains, users, and bookings.</p></div>
+      <div><strong>Contact</strong><p class="helper">admin@example.com</p></div>
+      <div><strong>Links</strong><p class="helper">Dashboard · Reports</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard | Online Railway System</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body data-page="home">
+  <header class="nav">
+    <div class="container nav-inner">
+  <a class="brand" href="index.html">Online Railway System</a>
+      <nav class="menu">
+        <a href="search.html">Search Train</a>
+        <a href="mybookings.html">My Bookings</a>
+        <a href="manage_confirmations.html">Confirmations</a>
+        <a href="seat_availability.html">Seat Availability</a>
+        <a href="cancellations.html">Cancellations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="helper">Hello, <span data-user>Guest</span> · <button class="ghost" data-logout>Logout</button></div>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Your Dashboard</h1>
+      <p>Search for trains or review your bookings.</p>
+    </div>
+  </section>
+
+  <main class="container mt-24 grid grid-3">
+    <div class="card">
+      <h3>Start a Search</h3>
+      <p class="helper">Find and book trains fast.</p>
+      <div class="actions mt-16"><a class="button" href="search.html"><button>Search Trains</button></a></div>
+    </div>
+    <div class="card">
+      <h3>My Bookings</h3>
+      <p class="helper">View or cancel tickets.</p>
+      <div class="actions mt-16"><a class="button" href="mybookings.html"><button>View Bookings</button></a></div>
+    </div>
+    <div class="card">
+      <h3>Ticket Confirmations</h3>
+      <p class="helper">View confirmed tickets.</p>
+      <div class="actions mt-16"><a class="button" href="manage_confirmations.html"><button class="ghost">View Confirmations</button></a></div>
+    </div>
+    <div class="card">
+      <h3>Seat Availability</h3>
+      <p class="helper">Check available seats.</p>
+      <div class="actions mt-16"><a class="button" href="seat_availability.html"><button class="ghost">Check Seats</button></a></div>
+    </div>
+    <div class="card">
+      <h3>Cancellations</h3>
+      <p class="helper">View cancellation records.</p>
+      <div class="actions mt-16"><a class="button" href="cancellations.html"><button class="ghost">View Cancellations</button></a></div>
+    </div>
+    <div class="card">
+      <h3>Need Help?</h3>
+      <p class="helper">Send us a message.</p>
+      <div class="actions mt-16"><a class="button" href="contact.html"><button class="ghost">Contact</button></a></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>About Us</strong><p class="helper">Demo app.</p></div>
+      <div><strong>Contact</strong><p class="helper">support@example.com</p></div>
+      <div><strong>Social</strong><p class="helper">Twitter · Facebook · Instagram</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+
